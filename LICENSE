@@ -1,0 +1,28 @@
+PROPRIETARY CLOSED-SOURCE BINARY DISTRIBUTION LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 Josselin Lerendu (CogniNav). All rights reserved.
+
+The compiled Android application packages (APK files) distributed through this
+repository ("the Software") are proprietary, closed-source software.
+
+You are granted a limited, personal, non-exclusive, non-transferable, revocable
+license to download and install the unmodified APK packages on your own Android
+device solely for personal evaluation and testing purposes.
+
+You may NOT:
+- Decompile, disassemble, reverse engineer, or extract source code or assets
+  from the Software, except to the extent expressly permitted by mandatory law;
+- Modify, repackage, sublicense, sell, rent, or redistribute the Software
+  without prior written authorization from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS" AS AN EXPERIMENTAL BETA BUILD, WITHOUT WARRANTY
+OF ANY KIND. ALWAYS OBEY LOCAL TRAFFIC LAWS AND REAL-WORLD ROAD SIGNS.
+
+-------------------------------------------------------------------------------
+THIRD-PARTY OPEN DATA & OPEN-SOURCE NOTICES
+-------------------------------------------------------------------------------
+- Map Data: OpenStreetMap contributors (ODbL 1.0)
+  https://www.openstreetmap.org/copyright
+- Map Rendering: MapLibre Native Android (BSD-2-Clause)
+- Routing & Transit Protocols: Valhalla (MIT), MOTIS v2 / Transitous (MIT)
+- Typography: Atkinson Hyperlegible (SIL Open Font License 1.1)
